@@ -1,20 +1,20 @@
 <!doctype html><html lang="ru"><head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0c1a32"><meta name="robots" content="noindex,nofollow">
-<title>IRBIS WORLD · Зимние маршруты и кафе · 4.3</title>
-<meta name="description" content="Садись за руль, загляни в кафе IRBIS, доставь груз и собери зимние открытки в 23 городах.">
+<title>IRBIS WORLD · Куда поедем? · 4.4</title>
+<meta name="description" content="Садись за руль, загляни в кафе IRBIS, доставь груз и собери зимние открытки на 28 городских маршрутах.">
 <meta property="og:locale" content="ru_RU">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="IRBIS WORLD">
-<meta property="og:title" content="IRBIS WORLD · Зимние маршруты и кафе · 4.3">
-<meta property="og:description" content="Садись за руль, загляни в кафе IRBIS, доставь груз и собери зимние открытки в 23 городах.">
+<meta property="og:title" content="IRBIS WORLD · Куда поедем? · 4.4">
+<meta property="og:description" content="Садись за руль, загляни в кафе IRBIS, доставь груз и собери зимние открытки на 28 городских маршрутах.">
 <meta property="og:image" content="https://hangildin.github.io/irbis-world/cover.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Зимняя поездка мимо Кул-Шарифа и моста Миллениум к АЗС IRBIS">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="IRBIS WORLD · Зимние маршруты и кафе · 4.3">
-<meta name="twitter:description" content="Садись за руль, загляни в кафе IRBIS, доставь груз и собери зимние открытки в 23 городах.">
+<meta name="twitter:title" content="IRBIS WORLD · Куда поедем? · 4.4">
+<meta name="twitter:description" content="Садись за руль, загляни в кафе IRBIS, доставь груз и собери зимние открытки на 28 городских маршрутах.">
 <meta name="twitter:image" content="https://hangildin.github.io/irbis-world/cover.jpg">
 <meta name="referrer" content="no-referrer">
 <link rel="preload" as="font" href="media/bold.woff" type="font/woff" crossorigin>
@@ -437,6 +437,119 @@ dialog.magnify{width:min(1600px,98vw);max-height:97dvh;border-radius:16px;touch-
 @media(max-width:620px){.jumpPanel select{font-size:16px}.jumpPanel svg{width:18px}.tvGallery .tvNote{font-size:16px}}
 @media(max-height:500px) and (orientation:landscape){.winter #marketArt{max-height:138px}}
 .welcome .row .close:focus:not(:focus-visible),.panel button:focus:not(:focus-visible){outline:none}
+
+
+/* Navigation, trip catalog and pocket wallet */
+.undo44,#back{min-height:44px;padding:7px 15px;margin-left:auto;gap:7px;font-size:17px;background:#07152ed9;border:1px solid #c3e4ff6b;border-radius:30px;flex:none}
+#back{padding:8px 20px 8px 16px;min-height:54px;margin:0;text-align:left;background:#edf7ff;color:#102641;font-size:20px;box-shadow:0 4px 0 #647e99}
+#back small{display:block;font-size:15px;max-width:min(14vw,177px);text-overflow:ellipsis;white-space:nowrap;overflow:hidden;color:#3b536d}
+.undo44 svg{width:19px}
+.side44{position:absolute;z-index:2;top:69%;font-size:16px;background:#071936e8;border:1px solid #a8d2ff83;border-radius:34px;min-height:47px;min-width:47px;padding:7px 13px;box-shadow:0 6px 16px #03173059}
+.side44 svg{color:#ffe278;stroke-width:2.4}
+#west44{left:var(--edge)}
+#west44 svg{transform:rotate(180deg)}
+#east44{right:var(--edge);flex-direction:row-reverse}
+dialog.hub44{width:min(1060px,96%);background:linear-gradient(130deg,#173858 0,#0e213e 79%);max-height:95dvh;scrollbar-color:#7898b7 #0b213a;scrollbar-width:thin}
+.hub44 .panel{padding:17px 22px 14px}
+.hub44 .panel>.row{min-height:44px}
+.hub44 .panel>.row .tag{position:absolute;left:24px;top:17px;letter-spacing:.11em;font-size:13px}
+.hub44 h2{font-size:34px;margin:-26px 0 14px;pointer-events:none;max-width:58%}
+.tabs44,.quick44{display:flex;gap:6px}
+.tabs44{position:sticky;top:-1px;z-index:4;background:#102841;padding:5px;border-radius:16px;margin-bottom:12px;box-shadow:0 2px 0 #07193275}
+.tabs44 button,.quick44 button{min-height:37px;border-radius:11px;flex:1 1 auto;font-size:18px;color:#cee0f4;padding:7px 10px;text-align:center}
+.tabs44 button:hover,.quick44 button:hover{background:#365671}
+.tabs44 button[aria-pressed=true]{color:#082542;background:#a2f0d9;box-shadow:0 3px 6px #08172878}
+.quick44{margin-top:11px}.quick44 button{border:1px solid #b7d4f42e;font-size:16px;background:#d7ecff09}.quick44 svg{color:#b9f3e6;width:19px}
+.tiles44{display:grid;gap:11px;grid-template-columns:repeat(4,minmax(0,1fr))}
+.tiles44.pair44{grid-template-columns:repeat(2,minmax(0,1fr))}
+.tile44{background:#203e5b;display:flex;align-items:stretch;justify-content:flex-start;flex-direction:column;border-radius:16px;overflow:hidden;padding:0 0 11px;gap:0;box-shadow:inset 0 0 0 1px #c2e3ff20,0 4px 9px #07152954;text-align:left;scroll-margin-top:55px}
+.tile44:hover{box-shadow:inset 0 0 0 2px #a3f1db;filter:brightness(1.09)}
+.tile44 div,.hero44{display:block;height:clamp(73px,11.3dvh,130px);position:relative;overflow:hidden}
+.pair44 .tile44 div{height:clamp(120px,22dvh,230px)}
+.tile44 img,.tile44 canvas,.hero44 img,.hero44 canvas{display:block;width:100%;height:100%;object-fit:cover}
+.tile44 em{display:flex;align-items:center;gap:4px;position:absolute;bottom:7px;left:8px;font:700 14px Ropa,sans-serif;color:#fff;background:#061932dc;padding:5px;border-radius:8px;border:1px solid #ebfdff55}
+.tile44 em svg{width:17px;height:17px;color:#ffe597}
+.tile44 strong{font-size:clamp(17px,1.43vw,20px);line-height:1.05;padding:10px 11px 4px;letter-spacing:-.012em}
+.tile44>span{padding:0 11px;color:#c2dcf3;font-size:16px;line-height:1.15;font-weight:400}
+.hub44 .choices{margin:0}
+.topic44 h2{font-size:clamp(26px,4.7vw,34px);margin-top:9px}
+.topic44 p{margin-bottom:7px}
+.hero44{height:clamp(108px,20dvh,174px);border-radius:17px;margin:12px 0}
+.out44{display:inline-block;font-weight:bold;text-decoration:none;color:#a7f3df;padding:8px 0 14px;font-size:17px}
+.plastic44{border-radius:18px;background:linear-gradient(126deg,#1f5680,#1a4566 48%,#123b57 48%,#225983 76%,#264766 76%);font-weight:bold;letter-spacing:.025em;min-height:140px;margin:12px 0;padding:20px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:inset 0 0 0 1px #a1e0f551}
+.plastic44.loyal44{background:linear-gradient(112deg,#e12543,#a6072c 55%,#bf0737 55%,#ec3452)}
+.plastic44 div{display:flex;align-items:center;justify-content:space-between}
+.plastic44 img{width:100px;padding:7px;border-radius:16px;background:white}
+.plastic44 strong{font-size:28px;color:#ffea98}
+.lid44,.meter44{margin:10px 0 20px;background:#081528;color:white;padding:13px;display:flex;align-items:center;justify-content:space-evenly;border-radius:12px;font-weight:bold}
+.lid44 strong{background:#ffe38a;color:#132435;padding:8px 25px;border-radius:10px;font-size:29px}
+.meter44{padding:0;height:12px;overflow:hidden;justify-content:start}.meter44 i{background:#87ebca;height:100%}
+.txn span small{margin:3px 0}.txn strong{white-space:nowrap}
+@media(max-width:1050px){
+ #map span{display:none}
+ #back{font-size:18px;padding:7px 14px}
+ .tiles44{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(max-width:790px){
+ .tiles44{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .tabs44 button,.quick44 button{font-size:16px;padding:7px 5px}
+ .side44{padding:6px;top:71%}.side44 span{display:none}
+ #back small{max-width:14vw;font-size:14px}
+ #acts button{padding:8px}
+}
+@media(max-width:670px){
+ #map span{display:inline;font-size:16px}
+ #map{padding:0 10px}#map svg{display:none}
+ #back{position:absolute;bottom:calc(100% + 12px);right:0;font-size:17px;min-height:42px;padding:6px 12px;box-shadow:0 3px 0 #718497}
+ #back span{display:flex;gap:6px;align-items:center}
+ #back small{max-width:30vw;font-size:15px;padding-left:6px;border-left:1px solid #a4afba}
+ .travelling #back{position:static;align-self:flex-end;min-height:42px;border-radius:15px;gap:3px;padding:5px 7px}
+ .travelling #back small{display:none}
+ #acts button{font-size:16px;padding:6px 3px}
+ .hub44 .panel{padding:13px}
+ .hub44 .panel>.row .tag{font-size:12px;top:15px;left:14px;max-width:49%;letter-spacing:.055em}
+ .hub44 h2{font-size:26px;margin:-20px 0 13px}
+ .undo44{font-size:16px;padding:5px 9px;min-height:39px;gap:4px}
+ .close{width:39px;height:39px}
+ .row{gap:6px}
+ .tabs44,.quick44{gap:3px}
+ .tabs44{padding:3px;margin-bottom:9px}
+ .tabs44 button{font-size:clamp(13px,3.9vw,17px);padding:5px 2px}
+ .quick44 button{font-size:15px}.quick44 svg{display:none}
+ .tile44 strong{padding:8px 9px 4px}
+ .tile44>span{padding:0 9px;font-size:15px}
+ .tile44 div,.pair44 .tile44 div{height:clamp(70px,21.5vw,125px)}
+ .tile44 em{bottom:4px;left:5px;font-size:13px;padding:3px}.tile44 em svg{width:16px;height:16px}
+}
+@media(max-width:380px){
+ #map span{display:none}#map svg{display:block}#map{padding:0 10px}
+ .hub44 .panel{padding:10px}
+ .hub44 .panel>.row .tag{left:11px;top:10px;max-width:50%;font-size:11px}
+ .hub44 h2{font-size:23px;margin-top:-20px}
+ .tabs44 button{font-size:13px;letter-spacing:-.02em}
+ .tabs44{gap:1px}
+ .tile44 strong{font-size:16px}.tile44>span{font-size:14px}
+ .side44{top:68%}
+ .travelling #back{flex-direction:column;font-size:14px;box-shadow:none}
+}
+@media(max-height:560px) and (orientation:landscape){
+ .tiles44{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .tiles44.pair44{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .tile44 div{height:77px}
+ .side44{top:auto;bottom:calc(var(--bottom) + 58px);min-height:40px;min-width:40px;padding:4px 8px}
+ .side44 span{display:none}
+ .undo44{min-height:34px}
+ #back{position:static;min-height:41px;padding:5px 12px;box-shadow:none}
+ #back small{display:none}
+ #map span{display:none}#map svg{display:block}
+ .topic44 h2{font-size:25px}
+ .hero44{height:112px}
+}
+
+@media(max-height:560px) and (orientation:landscape) and (min-width:530px){
+ #acts.road:has(> :nth-child(4)){display:flex;justify-content:center}
+ #acts.road button{padding:5px 10px;min-height:40px;flex:0 1 auto}
+}
 </style>
 </head><body>
 <main id="town" aria-label="Игра IRBIS WORLD">
@@ -444,13 +557,13 @@ dialog.magnify{width:min(1600px,98vw);max-height:97dvh;border-radius:16px;touch-
 <div id="marks"></div>
 <header><button id="logo" data-go="guide" aria-label="Как играть"><img alt="IRBIS" src="media/irbis.webp"><strong>WORLD</strong></button>
 <button id="place" data-go="map"></button>
-<button id="cities" data-go="cities" aria-label="Города и АЗС"></button><aside><button data-go="phone" id="phone" aria-label="Мой ИРБИС"></button><button id="map" data-go="map" aria-label="Карта мира"></button><button id="options" data-go="options" aria-label="Настройки"></button></aside></header>
+<button id="cities" data-go="cities" aria-label="Города и АЗС"></button><aside><button data-go="phone" id="phone" aria-label="Мой ИРБИС"></button><button id="map" data-go="map" aria-label="Куда поедем?"></button><button id="options" data-go="options" aria-label="Настройки"></button></aside></header>
 <div id="storageWarning" role="status" hidden>Сохранение недоступно. Прогресс только до закрытия вкладки.</div><div id="hint" role="status" hidden></div>
 <button id="snap" data-go="snap" hidden></button><button id="branch" data-go="branch" hidden></button>
-<div id="wheel" hidden></div>
+<button id="west44" class="side44" hidden></button><button id="east44" class="side44" hidden></button><div id="wheel" hidden></div>
 <footer><div id="stick" role="group" aria-label="Джойстик"><i></i></div><div id="acts"></div><button id="back" data-go="back" aria-label="Назад"></button></footer>
 <div id="load"><div>IRBIS <b>WORLD</b></div><span>Зажигаем огни…</span></div>
 <dialog id="dialog" aria-labelledby="headline"></dialog>
 </main>
-<script src="irbis.43.0d897514f1.js"></script>
+<script src="irbis.44.4a8313ad23.js"></script>
 </body></html>
